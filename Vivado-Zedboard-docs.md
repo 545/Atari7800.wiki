@@ -1,0 +1,1 @@
+Hardware User's Guide: http://zedboard.org/sites/default/files/ZedBoard_HW_UG_v1_1.pdf
