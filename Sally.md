@@ -1,5 +1,8 @@
 ## 6502C Core
 
+### Documentation
+[6502 Family manual](http://archive.6502.org/books/mcs6500_family_hardware_manual.pdf)
+
 ### OpenCores options:
 #### VHDL:
 * http://opencores.org/project,cpu6502_true_cycle
