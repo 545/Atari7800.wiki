@@ -6,6 +6,8 @@ General Resources
 * Wikipedia: https://en.wikipedia.org/wiki/Atari_7800
 * atari7800wiki: https://sites.google.com/site/atari7800wiki/home
 
+* [FPGA Project](http://atariage.com/forums/topic/214384-has-anyone-worked-on-an-fpga-atari-7800/)
+
 Video
 =====
 
