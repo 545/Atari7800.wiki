@@ -8,6 +8,7 @@ General Resources
 * atari7800wiki: https://sites.google.com/site/atari7800wiki/home
 
 * [pins](http://www.atariage.com/7800/faq/index.html#cat2_9)
+* [faq](http://www.atariage.com/7800/faq/index.html)
 
 * [FPGA Project](http://atariage.com/forums/topic/214384-has-anyone-worked-on-an-fpga-atari-7800/)
 
