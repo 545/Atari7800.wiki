@@ -1,0 +1,1 @@
+* [Confidential Specs](http://www.atarimuseum.com/ahs_archives/archives/pdf/videogames/7800/gcc1702b_maria_specs.pdf)
