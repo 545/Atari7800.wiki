@@ -18,10 +18,8 @@ https://sites.google.com/site/atari7800wiki/7800-control-register
 
 TIA WIKIPEDIA: https://en.wikipedia.org/wiki/Television_Interface_Adaptor
 
-Core
-=====
-
-6502 Family manual: http://archive.6502.org/books/mcs6500_family_hardware_manual.pdf
+[Core](https://github.com/545/Atari7800/wiki/Sally)
+====
 
 Memory
 =====
