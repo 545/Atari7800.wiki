@@ -1,6 +1,7 @@
 General Resources
 =================
 
+* [Programming Guides from atari7800.org](http://www.atari7800.org/manuals/Devcard.htm)
 * Atari7800 "wiki": https://sites.google.com/site/atari7800wiki/home 
 * Programming Guide: http://pdf.textfiles.com/technical/7800_software.pdf 
 * Wikipedia: https://en.wikipedia.org/wiki/Atari_7800
