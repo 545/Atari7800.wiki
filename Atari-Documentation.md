@@ -14,11 +14,12 @@ Video
 Two video sources controlled by Control Register
 https://sites.google.com/site/atari7800wiki/7800-control-register
 
-* atari7800wiki: https://sites.google.com/site/atari7800wiki/graphics-modes
-* TIA: http://www.atarihq.com/danb/tia.shtml
-* random blog post: https://thewanderingnerd.wordpress.com/2014/01/20/the-late-lamentable-atari-7800/comment-page-1/
+### [Maria](https://github.com/545/Atari7800/wiki/Maria)
 
-TIA WIKIPEDIA: https://en.wikipedia.org/wiki/Television_Interface_Adaptor
+### TIA
+
+* http://www.atarihq.com/danb/tia.shtml
+* https://en.wikipedia.org/wiki/Television_Interface_Adaptor
 
 [Core](https://github.com/545/Atari7800/wiki/Sally)
 ====
