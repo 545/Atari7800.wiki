@@ -3,7 +3,6 @@
 ### Documentation
   * [6502 Family manual](http://archive.6502.org/books/mcs6500_family_hardware_manual.pdf)
 
-  * [6502 ISA](http://www.6502.org/tutorials/6502opcodes.html)
 
 ### OpenCores options:
 #### VHDL:
