@@ -2,7 +2,7 @@
 
 ### Documentation
   * [6502 Family manual](http://archive.6502.org/books/mcs6500_family_hardware_manual.pdf)
-  * [useful website](6502.org)
+  * [useful website](http://www.6502.org)
 
 
 ### OpenCores options:
