@@ -32,6 +32,7 @@ Memory
 =====
 
 Lots of information contained in the programming guide
+  * [memory info](http://atarihq.com/danb/files/78map.txt)
 
 Sound
 =====
