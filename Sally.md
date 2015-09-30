@@ -5,6 +5,9 @@
   * [useful website](http://www.6502.org)
   * [tidbit about clocking](http://breaks.googlecode.com/svn/trunk/Docs/6502/PHI.txt)
 
+### Verification:
+* [testing suite](https://github.com/Klaus2m5/6502_65C02_functional_tests)
+
 
 ### OpenCores options:
 #### VHDL:
