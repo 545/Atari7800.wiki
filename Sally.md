@@ -16,3 +16,5 @@
 
 #### Verilog
 * http://opencores.org/project,ag_6502
+* [new core](http://ladybug.xs4all.nl/arlet/fpga/6502/)
+* [updated new core](https://github.com/Arlet/verilog-6502/blob/master/README)
