@@ -5,7 +5,6 @@ General Resources
 * Atari7800 "wiki": https://sites.google.com/site/atari7800wiki/home 
 * Programming Guide: http://pdf.textfiles.com/technical/7800_software.pdf 
 * Wikipedia: https://en.wikipedia.org/wiki/Atari_7800
-* atari7800wiki: https://sites.google.com/site/atari7800wiki/home
 * Atari 7800 Block Diagram: http://gamesx.com/wiki/lib/exe/fetch.php?media=schematics:atari-7800-ntsc-schematic.png
 
 * [pins](http://www.atariage.com/7800/faq/index.html#cat2_9)
