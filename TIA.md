@@ -6,3 +6,4 @@
 * [Sound guide](http://www.randomterrain.com/atari-2600-memories-music-and-sound.html)
 * [Tone Toy](http://www.randomterrain.com/atari-2600-memories-program-tone-toy-2008.html)
 * [Circuit diagram](http://www.midibox.org/dokuwiki/doku.php?id=midibox_tia)
+* [More info on how it works](http://problemkaputt.de/2k6specs.htm)
