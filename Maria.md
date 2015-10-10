@@ -8,4 +8,4 @@
 
 * [Development RAM Card](http://www.atari7800.org/manuals/Devcard.htm)
 
-* 
+* [Color Palette stuff](http://atariage.com/forums/uploads/monthly_02_2013/post-18-0-91412800-1361470395.png)
