@@ -4,4 +4,8 @@
 
 * [atari7800wiki](https://sites.google.com/site/atari7800wiki/graphics-modes)
 
-* [random blog post](https://thewanderingnerd.wordpress.com/2014/01/20/the-late-lamentable-atari-7800/comment-page-1/)
+* ["3600" Software Guide](http://www.atarimuseum.com/ahs_archives/archives/pdf/videogames/7800/3600_software_guide.pdf) - Looks strikingly similar to the 7800
+
+* [Development RAM Card](http://www.atari7800.org/manuals/Devcard.htm)
+
+* 
