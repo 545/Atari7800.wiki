@@ -1,1 +1,1 @@
-(Wikipedia)[https://en.wikipedia.org/wiki/MOS_Technology_6532]
+[Wikipedia](https://en.wikipedia.org/wiki/MOS_Technology_6532)
