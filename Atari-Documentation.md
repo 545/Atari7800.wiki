@@ -13,6 +13,8 @@ General Resources
 * [FPGA Project](http://atariage.com/forums/topic/214384-has-anyone-worked-on-an-fpga-atari-7800/)
 
 * [Danb example sprite project - use for testing](http://www.atarihq.com/danb/files/7800sprt.s)
+
+* [schematic](https://atariage.com/7800/archives/schematics_ntsc/Schematic_7800_NTSC_Low.html)
 Video
 =====
 
